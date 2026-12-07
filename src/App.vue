@@ -5,7 +5,7 @@ import { games } from './data/games'
 </script>
 
 <template>
-  <div id="top" class="relative min-h-screen overflow-hidden bg-[#080b14] text-slate-100">
+  <div class="relative min-h-screen overflow-hidden bg-[#080b14] text-slate-100">
     <div class="ambient ambient--one" aria-hidden="true" />
     <div class="ambient ambient--two" aria-hidden="true" />
     <AppHeader />
