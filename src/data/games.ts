@@ -1,0 +1,21 @@
+import type { Game } from '../types/game'
+
+export const games = [
+  {
+    id: 'codenames', name: 'Codenames',
+    description: 'Give one-word clues, connect your team’s agents, and avoid the assassin in this shared-screen word game.',
+    playerCount: '2 teams', status: 'coming-soon', artwork: 'codenames',
+    repositoryUrl: 'https://github.com/dakal-vehikl/codenames-with-matt',
+  },
+  {
+    id: 'hues-and-cues', name: 'Hues and Cues',
+    description: 'Use imaginative clues to guide everyone toward the right colour on a vibrant 480-square board.',
+    playerCount: '3–10 players', status: 'coming-soon', artwork: 'hues',
+    repositoryUrl: 'https://github.com/dakal-vehikl/hues-and-cues-with-matt',
+  },
+  {
+    id: 'connect-4', name: 'Connect 4',
+    description: 'Drop your discs, plan your moves, and be the first to connect four in a row.',
+    playerCount: '2 players', status: 'coming-soon', artwork: 'connect-4',
+  },
+] satisfies Game[]

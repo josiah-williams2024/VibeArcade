@@ -1,5 +1,24 @@
-# Vue 3 + TypeScript + Vite
+# Vibe Arcade
 
-This template should help get you started developing with Vue 3 and TypeScript in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+A central gaming lounge for discovering multiplayer board games built by Vehikl developers.
 
-Learn more about the recommended Project Setup and IDE Support in the [Vue Docs TypeScript Guide](https://vuejs.org/guide/typescript/overview.html#project-setup).
+## Local development
+
+```bash
+npm install
+npm run dev
+```
+
+## Quality checks
+
+```bash
+npm run lint
+npm run typecheck
+npm run build
+```
+
+## Adding a game
+
+Add one typed entry to `src/data/games.ts`. A game can include a repository link before it has a deployed play URL; cards only show an active play action when `playUrl` is present.
+
+The lounge intentionally does not import code or state from the individual game repositories.
