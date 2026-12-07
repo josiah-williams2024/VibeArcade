@@ -12,6 +12,9 @@ dist
 dist-ssr
 *.local
 
+# Independently managed game repositories
+/games/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
