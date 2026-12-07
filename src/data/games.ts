@@ -4,8 +4,9 @@ export const games = [
   {
     id: 'codenames', name: 'Codenames',
     description: 'Give one-word clues, connect your team’s agents, and avoid the assassin in this shared-screen word game.',
-    playerCount: '2 teams', status: 'coming-soon', artwork: 'codenames',
+    playerCount: '2 teams', status: 'available', artwork: 'codenames',
     repositoryUrl: 'https://github.com/dakal-vehikl/codenames-with-matt',
+    playUrl: 'https://josiah-williams2024.github.io/VibeArcade-CodeNames/',
   },
   {
     id: 'hues-and-cues', name: 'Hues and Cues',
