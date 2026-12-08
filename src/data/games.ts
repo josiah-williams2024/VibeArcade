@@ -11,8 +11,9 @@ export const games = [
   {
     id: 'hues-and-cues', name: 'Hues and Cues',
     description: 'Use imaginative clues to guide everyone toward the right colour on a vibrant 480-square board.',
-    playerCount: '3–10 players', status: 'coming-soon', artwork: 'hues',
+    playerCount: '3–10 players', status: 'available', artwork: 'hues',
     repositoryUrl: 'https://github.com/dakal-vehikl/hues-and-cues-with-matt',
+    playUrl: 'https://josiah-williams2024.github.io/VibeArcade-hues-and-cues/',
   },
   {
     id: 'connect-4', name: 'Connect 4',
