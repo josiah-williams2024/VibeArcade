@@ -18,6 +18,8 @@ export const games = [
   {
     id: 'connect-4', name: 'Connect 4',
     description: 'Drop your discs, plan your moves, and be the first to connect four in a row.',
-    playerCount: '2 players', status: 'coming-soon', artwork: 'connect-4',
+    playerCount: '2 players', status: 'available', artwork: 'connect-4',
+    repositoryUrl: 'https://github.com/josiah-williams2024/VibeArcade-Connect-4',
+    playUrl: 'https://josiah-williams2024.github.io/VibeArcade-Connect-4/',
   },
 ] satisfies Game[]
